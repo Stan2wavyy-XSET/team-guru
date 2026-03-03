@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../guru"
+		},
+		{
+			"name": "team guru",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "team guru"
+	}
+}
